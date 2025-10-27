@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://Abror-maker.github.io/Market",
+  "homepage": "https://Abror-maker.git.io/usestate/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
